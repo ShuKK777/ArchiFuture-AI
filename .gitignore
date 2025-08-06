@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Logs and databases
+*.log
+*.sqlite3
+*.db
+
+# Project-specific
+# Ignore model files
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.ptl
+*.pthl
+*.pth.tar
+*.pt.tar
+
+# Ignore output directories
+outputs/
+results/
+debug_output.log
+
+# jpg and png
+*.jpg
+*.png
+*.jpeg
+*.webp
+
+# Ignore all files in the data directory
+data/
+
+# Ignore all files in the models directory
+models/
+
+# Ignore all files in the results directory
+results/
