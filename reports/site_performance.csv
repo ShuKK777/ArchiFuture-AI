@@ -1,0 +1,5 @@
+site_name,GPT-4o Baseline,Optimized TWGI,Text-only TWGI
+Commercial,85.2,87.6,67.8
+Industrial,82.2,86.8,70.0
+Residential,83.9,88.8,68.2
+Villa,84.4,86.8,63.7

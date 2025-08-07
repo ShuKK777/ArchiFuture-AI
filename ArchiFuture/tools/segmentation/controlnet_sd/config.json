@@ -1,0 +1,55 @@
+{
+  "models": {
+    "controlnet_canny": {
+      "model_path": "models/control_v11p_sd15_canny",
+      "version": "v1.1",
+      "device": "cuda"
+    },
+    "stable_diffusion": {
+      "model_path": "models/sd_v1.5",
+      "version": "v1.5",
+      "device": "cuda"
+    }
+  },
+  "preprocessing": {
+    "white_bg": {
+      "threshold": 240,
+      "adaptive": true,
+      "method": "otsu"
+    },
+    "edge_detection": {
+      "method": "canny",
+      "low_threshold": 50,
+      "high_threshold": 150
+    },
+    "denoising": {
+      "method": "bilateral",
+      "params": {
+        "d": 15,
+        "sigma_color": 75,
+        "sigma_space": 75
+      }
+    }
+  },
+  "generation": {
+    "guidance_scale": 7.5,
+    "num_inference_steps": 30,
+    "controlnet_conditioning_scale": 0.8,
+    "styles": {
+      "modern": {
+        "prompt": "modern architectural sketch, clean lines",
+        "negative_prompt": "messy, unclear, incomplete"
+      },
+      "traditional": {
+        "prompt": "traditional architectural drawing, detailed",
+        "negative_prompt": "modern, minimalist"
+      }
+    }
+  },
+  "quality_metrics": {
+    "edge_clarity_threshold": 0.9,
+    "detail_preservation_threshold": 0.85,
+    "style_consistency_threshold": 0.88,
+    "background_cleanliness_threshold": 0.95
+  }
+} 
