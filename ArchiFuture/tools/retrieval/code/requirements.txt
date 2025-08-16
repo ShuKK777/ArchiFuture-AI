@@ -1,0 +1,6 @@
+torch
+open_clip_torch
+pandas
+openpyxl
+Pillow
+faiss-cpu  # 可选，用于加速大规模检索

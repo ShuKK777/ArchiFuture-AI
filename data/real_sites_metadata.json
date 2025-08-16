@@ -1,0 +1,245 @@
+{
+  "commercial": {
+    "name": "商业综合体用地",
+    "description": "位于城市核心区域的商业综合体开发用地，周边有住宅和商业建筑，交通便利，适合打造集购物、餐饮、娱乐为一体的城市商业中心。",
+    "file": "commercial_real.jpg",
+    "original_file": "commercial_site.png",
+    "processing": {
+      "target_size": [
+        1024,
+        1024
+      ],
+      "original_size": [
+        720,
+        380
+      ],
+      "scale_ratio": 1.4222222222222223,
+      "enhanced": true,
+      "padded": true
+    },
+    "features": {
+      "colors": {
+        "green": 151.15553362573098,
+        "brown": 137.6083311403509,
+        "gray": 149.7096479044835
+      },
+      "edge_density": 112.22184838183227,
+      "brightness": 151.14791301169592,
+      "contrast": 86.34466855386407,
+      "size_original": [
+        720,
+        380
+      ]
+    },
+    "file_info": {
+      "size_bytes": 158791,
+      "format": "JPEG",
+      "quality": 95
+    },
+    "timestamp": "2025-07-17T20:49:30.108494",
+    "constraints": {
+      "max_height": "6-12层",
+      "plot_ratio": "≤ 3.0",
+      "green_ratio": "≥ 20%",
+      "parking": "1车位/100㎡商业面积",
+      "access": "需要多个出入口",
+      "considerations": [
+        "人流动线",
+        "商业展示面",
+        "停车便利性",
+        "公共交通接驳"
+      ],
+      "environmental": "周边环境复杂，需仔细规划"
+    },
+    "opportunities": [
+      "打造地标性商业建筑",
+      "创建开放式商业广场",
+      "整合多功能商业业态",
+      "优化购物体验流线",
+      "利用现有自然景观资源",
+      "采光条件良好，适合大窗设计",
+      "地形变化丰富，可创造层次感"
+    ]
+  },
+  "industrial": {
+    "name": "工业园区空地",
+    "description": "位于工业开发区内的空置用地，地形相对平整，周边为工业厂房和仓储设施，具备完善的基础设施，适合发展现代制造业或物流产业。",
+    "file": "industrial_real.jpg",
+    "original_file": "industrial_site.png",
+    "processing": {
+      "target_size": [
+        1024,
+        1024
+      ],
+      "original_size": [
+        600,
+        337
+      ],
+      "scale_ratio": 1.7066666666666668,
+      "enhanced": true,
+      "padded": true
+    },
+    "features": {
+      "colors": {
+        "green": 119.74958456973293,
+        "brown": 108.85429970326412,
+        "gray": 113.87864490603367
+      },
+      "edge_density": 120.08497136896443,
+      "brightness": 118.0754846686449,
+      "contrast": 37.251545608671435,
+      "size_original": [
+        600,
+        337
+      ]
+    },
+    "file_info": {
+      "size_bytes": 205196,
+      "format": "JPEG",
+      "quality": 95
+    },
+    "timestamp": "2025-07-17T20:49:30.161117",
+    "constraints": {
+      "max_height": "≤ 24m",
+      "plot_ratio": "≤ 1.0",
+      "green_ratio": "≥ 15%",
+      "parking": "1车位/200㎡工业面积",
+      "access": "货车通道宽度≥6m",
+      "considerations": [
+        "货物装卸",
+        "生产流线",
+        "环保要求",
+        "员工设施"
+      ],
+      "environmental": "周边环境复杂，需仔细规划"
+    },
+    "opportunities": [
+      "建设绿色工业园区",
+      "集成智能制造设施",
+      "优化物流配送系统",
+      "创建员工休闲空间"
+    ]
+  },
+  "residential": {
+    "name": "住宅建设用地",
+    "description": "位于新城区的住宅开发用地，周边规划有学校、商业等配套设施，环境优美，适合开发中高端住宅社区。",
+    "file": "residential_real.jpg",
+    "original_file": "residential_site.png",
+    "processing": {
+      "target_size": [
+        1024,
+        1024
+      ],
+      "original_size": [
+        750,
+        400
+      ],
+      "scale_ratio": 1.3653333333333333,
+      "enhanced": true,
+      "padded": true
+    },
+    "features": {
+      "colors": {
+        "green": 146.10760666666667,
+        "brown": 118.889442,
+        "gray": 144.16510444444447
+      },
+      "edge_density": 110.59116599731222,
+      "brightness": 141.54808333333332,
+      "contrast": 52.147586981499494,
+      "size_original": [
+        750,
+        400
+      ]
+    },
+    "file_info": {
+      "size_bytes": 273976,
+      "format": "JPEG",
+      "quality": 95
+    },
+    "timestamp": "2025-07-17T20:49:30.309239",
+    "constraints": {
+      "max_height": "根据规划确定",
+      "plot_ratio": "≤ 2.5",
+      "green_ratio": "≥ 30%",
+      "parking": "1车位/户",
+      "access": "人车分流",
+      "considerations": [
+        "居住舒适度",
+        "采光通风",
+        "社区配套",
+        "儿童活动空间"
+      ],
+      "environmental": "周边环境复杂，需仔细规划"
+    },
+    "opportunities": [
+      "打造宜居社区环境",
+      "创新住宅产品类型",
+      "完善社区配套设施",
+      "营造邻里交往空间",
+      "利用现有自然景观资源",
+      "地形变化丰富，可创造层次感"
+    ]
+  },
+  "villa": {
+    "name": "郊区自然用地",
+    "description": "位于城市郊区的优质地块，自然环境优美，地形起伏有致，适合开发低密度高端别墅项目，打造高品质居住社区。",
+    "file": "villa_real.jpg",
+    "original_file": "villa_site.png",
+    "processing": {
+      "target_size": [
+        1024,
+        1024
+      ],
+      "original_size": [
+        1200,
+        900
+      ],
+      "scale_ratio": 0.8533333333333334,
+      "enhanced": true,
+      "padded": true
+    },
+    "features": {
+      "colors": {
+        "green": 143.87986666666666,
+        "brown": 120.83166222222215,
+        "gray": 131.32848055555561
+      },
+      "edge_density": 113.24323176183154,
+      "brightness": 136.9143435185185,
+      "contrast": 58.737011858293,
+      "size_original": [
+        1200,
+        900
+      ]
+    },
+    "file_info": {
+      "size_bytes": 437684,
+      "format": "JPEG",
+      "quality": 95
+    },
+    "timestamp": "2025-07-17T20:49:30.516077",
+    "constraints": {
+      "max_height": "≤ 3层",
+      "plot_ratio": "≤ 0.6",
+      "green_ratio": "≥ 40%",
+      "parking": "2-3车位/户",
+      "access": "私人车道",
+      "considerations": [
+        "私密性",
+        "景观设计",
+        "户外空间",
+        "建筑风格统一"
+      ],
+      "environmental": "周边环境复杂，需仔细规划"
+    },
+    "opportunities": [
+      "设计高品质别墅产品",
+      "营造私家花园景观",
+      "创造室内外一体化生活",
+      "打造社区高端形象",
+      "利用现有自然景观资源",
+      "地形变化丰富，可创造层次感"
+    ]
+  }
+}

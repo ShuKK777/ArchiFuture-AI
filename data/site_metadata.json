@@ -1,0 +1,62 @@
+{
+  "residential": {
+    "name": "住宅地块",
+    "file": "residential_site.png",
+    "dimensions": "80m x 60m",
+    "area": 4800,
+    "context": "suburban residential",
+    "constraints": [
+      "height: max 3 floors",
+      "setback: 5m all sides",
+      "coverage: max 40%"
+    ]
+  },
+  "commercial": {
+    "name": "商业地块",
+    "file": "commercial_site.png",
+    "dimensions": "100m x 80m (L-shaped)",
+    "area": 7000,
+    "context": "urban commercial street",
+    "constraints": [
+      "height: max 6 floors",
+      "setback: 3m sides",
+      "coverage: max 70%"
+    ]
+  },
+  "mixed_use": {
+    "name": "混合用途地块",
+    "file": "mixed_use_site.png",
+    "dimensions": "90m x 70m (irregular)",
+    "area": 5800,
+    "context": "transit-oriented development",
+    "constraints": [
+      "height: max 8 floors",
+      "mixed program required",
+      "coverage: max 60%"
+    ]
+  },
+  "industrial": {
+    "name": "工业地块",
+    "file": "industrial_site.png",
+    "dimensions": "150m x 100m",
+    "area": 15000,
+    "context": "industrial park",
+    "constraints": [
+      "height: max 15m",
+      "loading dock required",
+      "coverage: max 50%"
+    ]
+  },
+  "villa": {
+    "name": "别墅地块",
+    "file": "villa_site.png",
+    "dimensions": "50m x 50m",
+    "area": 2500,
+    "context": "low-density residential",
+    "constraints": [
+      "height: max 2 floors",
+      "garden required",
+      "coverage: max 30%"
+    ]
+  }
+}

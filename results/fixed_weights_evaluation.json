@@ -1,0 +1,1125 @@
+{
+  "original_experiment_config": {
+    "sites": [
+      "commercial_real.jpg",
+      "industrial_real.jpg",
+      "residential_real.jpg",
+      "villa_real.jpg"
+    ],
+    "methods": [
+      "optimized_twgi",
+      "text_only_twgi",
+      "gpt4o_baseline"
+    ],
+    "repetitions": 3,
+    "total_tests": 36
+  },
+  "reevaluation_timestamp": "2025-07-18T01:16:26.648629",
+  "evaluation_method": "fixed_weights_hybrid",
+  "evaluation_weights": "40%客观评分 + 30%DeepSeek + 30%GPT-4o",
+  "summary_statistics": {
+    "optimized_twgi": {
+      "avg_new_score": 87.5,
+      "avg_original_score": 99.375,
+      "avg_difference": -11.875,
+      "min_new_score": 86.8,
+      "max_new_score": 89.6
+    },
+    "text_only_twgi": {
+      "avg_new_score": 67.42500000000001,
+      "avg_original_score": 67.375,
+      "avg_difference": 0.0500000000000019,
+      "min_new_score": 44.7,
+      "max_new_score": 84.7
+    },
+    "gpt4o_baseline": {
+      "avg_new_score": 83.925,
+      "avg_original_score": 98.875,
+      "avg_difference": -14.950000000000001,
+      "min_new_score": 80.9,
+      "max_new_score": 87.1
+    }
+  },
+  "reevaluated_results": [
+    {
+      "site": "commercial_real.jpg",
+      "site_type": "commercial",
+      "method": "optimized_twgi",
+      "repetition": 1,
+      "original_score": 100,
+      "new_hybrid_score": 88.0,
+      "score_difference": -12.0,
+      "improvement_ratio": 0.88,
+      "detailed_evaluation": {
+        "final_score": 88.0,
+        "objective_score": 100,
+        "deepseek_score": 88.0,
+        "deepseek_reason": "该设计文本展现了高度的专业性和系统性，在多个维度上表现突出：  \n1. **专业术语**使用精准且全面（如\"cardinal orientation mapping\"、\"spatial sequence planning\"等），覆盖建筑学核心领域；  \n2. **空间设计思维**具有深度，通过分层级的分析（从宏观场地到微观空间关系）体现专业逻辑；  \n3. **技术细节**具体且可行（如结构系统、环境性能等），但部分子系统（如机电）可进一步细化；  \n4. **场地分析**非常深入，涵盖物理环境、视觉、交通等多元要素，符合商业项目需求；  \n5. **创新性**体现在\"灵活性规划\"和\"可持续整合\"等前瞻性考量，但概念方案（parti）的突破性可强化。  \n\n扣分点：未完全展开技术实施细节（如具体结构节点），且设计概念的原创性描述不足。整体达到优秀水平，接近卓越。",
+        "gpt4o_score": 72.0,
+        "gpt4o_reason": "该设计文本在专业术语的使用上较为准确，涵盖了建筑设计中常见的分析和设计要素，如日照分析、视觉联系、功能分区、动线组织、结构系统、可持续性等，体现了良好的空间设计思维和系统性。空间编程、流线、尺度、灵活性等方面的考虑较为全面，显示出一定的专业深度。技术细节方面，虽然提及了结构、环境系统、可持续性等关键点，但多为概念性表述，缺乏具体的技术方案和可行性细节。场地分析内容完整，涵盖了气候、地形、交通、邻里关系等，但分析深度和针对性不足，未体现对特定商业场地的独特理解。创新性方面，文本以常规流程为主，未见突出创新点或独特设计策略。总体而言，文本展现了良好的专业基础和系统性，但在技术细节、场地针对性和创新性方面尚有提升空间。",
+        "weights": {
+          "objective": 0.4,
+          "deepseek": 0.3,
+          "gpt4o": 0.3
+        },
+        "calculation_method": "objective:40%, deepseek:30%, gpt4o:30%",
+        "original_scores": {
+          "objective": 100,
+          "deepseek": 88.0,
+          "gpt4o": 72.0
+        }
+      },
+      "generation_time": 70.84323048591614
+    },
+    {
+      "site": "commercial_real.jpg",
+      "site_type": "commercial",
+      "method": "optimized_twgi",
+      "repetition": 2,
+      "original_score": 100,
+      "new_hybrid_score": 88.0,
+      "score_difference": -12.0,
+      "improvement_ratio": 0.88,
+      "detailed_evaluation": {
+        "final_score": 88.0,
+        "objective_score": 100,
+        "deepseek_score": 88.0,
+        "deepseek_reason": "该设计文本展现出高度的专业性和系统性，在多个维度上表现突出：  \n1. **专业术语**使用精准且全面（如\"cardinal orientation mapping\"、\"spatial sequence planning\"等），体现深度学科知识；  \n2. **空间设计思维**具有清晰的层级结构（从宏观场地分析到微观房间布局），符合商业建筑的专业逻辑；  \n3. **技术细节**覆盖结构、环境性能等关键领域，虽未完全展开但框架完整；  \n4. **场地分析**采用多维度交叉评估（微气候+视觉矩阵+地形等），方法论成熟；  \n5. **创新性**体现在\"flexibility planning\"和\"landscape integration\"等前瞻性考量。  \n\n扣分点：技术集成部分未完成（如缺少具体结构方案数据），且部分概念（如\"architectural parti\"）可进一步深化说明。整体达到优秀水平，接近卓越标准。",
+        "gpt4o_score": 72.0,
+        "gpt4o_reason": "该设计文本在专业术语的使用上较为准确，涵盖了建筑学中常见的分析与设计环节，如日照、微气候、视觉联系、功能分区、流线组织、体量塑造、结构与可持续性等，显示出较好的专业基础。空间设计思维体现为系统化的分析与分解，具备一定深度，能够指导实际设计流程。技术细节方面虽然涉及了结构、环境系统等要素，但表述仍偏概括，缺乏具体参数或技术实现路径。场地分析维度全面，但深度有待加强，未见对商业场地特有的客流、业态、运营等更细致的剖析。设计方案的创新性和实用性尚未充分体现，内容偏向标准流程，缺乏有针对性的创新策略或独特见解。整体而言，文本达到良好水平，具备较强的专业性，但在细节深度和创新表达上仍有提升空间。",
+        "weights": {
+          "objective": 0.4,
+          "deepseek": 0.3,
+          "gpt4o": 0.3
+        },
+        "calculation_method": "objective:40%, deepseek:30%, gpt4o:30%",
+        "original_scores": {
+          "objective": 100,
+          "deepseek": 88.0,
+          "gpt4o": 72.0
+        }
+      },
+      "generation_time": 54.10032653808594
+    },
+    {
+      "site": "commercial_real.jpg",
+      "site_type": "commercial",
+      "method": "optimized_twgi",
+      "repetition": 3,
+      "original_score": 100,
+      "new_hybrid_score": 86.8,
+      "score_difference": -13.200000000000003,
+      "improvement_ratio": 0.868,
+      "detailed_evaluation": {
+        "final_score": 86.8,
+        "objective_score": 100,
+        "deepseek_score": 88.0,
+        "deepseek_reason": "该设计文本展现出**优秀**的专业质量，具体表现为：  \n1. **专业术语**使用精准且全面（如\"cardinal orientation mapping\"、\"spatial sequence planning\"等），覆盖建筑学核心领域；  \n2. **空间设计思维**系统性强，从宏观场地分析到微观空间序列均有逻辑性分解；  \n3. **技术细节**具体（如结构系统、环境性能等），但部分条目（如可持续性措施）可进一步深化；  \n4. **场地分析**维度完整（微气候、视觉矩阵等），但缺乏具体数据支撑；  \n5. **创新性**体现在\"灵活性规划\"和\"多用途能力\"等前瞻性考量，但概念方案（parti）未展开说明。  \n\n扣分点：未完全达到\"卓越\"级因缺乏突破性设计策略或量化分析工具（如CFD模拟、BIM参数等），且部分技术整合（如可再生能源）仅提及未细化。整体仍属**高度专业且有深度**的商用建筑方案框架。",
+        "gpt4o_score": 68.0,
+        "gpt4o_reason": "该设计文本在专业术语的使用上较为准确，涵盖了建筑场地分析、空间组织、设计发展和技术集成等多个关键维度，显示出一定的专业深度。空间设计思维体现为对功能分区、流线、尺度关系等方面的关注，符合商业建筑的基本设计要求。技术细节方面，虽然列举了结构、环境和可持续性等要点，但缺乏具体的技术参数和实施细节，实际可行性描述较为笼统。场地分析维度全面，包括朝向、视觉、交通、地形等，但分析深度不够，未体现对具体场地特征的深入理解。设计方案的创新性和实用性方面，文本较为通用，缺乏针对商业场地的独特创新点和实际操作建议。整体来看，文本具备良好的专业基础，但在深度、细节和创新性上仍有提升空间。",
+        "weights": {
+          "objective": 0.4,
+          "deepseek": 0.3,
+          "gpt4o": 0.3
+        },
+        "calculation_method": "objective:40%, deepseek:30%, gpt4o:30%",
+        "original_scores": {
+          "objective": 100,
+          "deepseek": 88.0,
+          "gpt4o": 68.0
+        }
+      },
+      "generation_time": 54.66941833496094
+    },
+    {
+      "site": "industrial_real.jpg",
+      "site_type": "industrial",
+      "method": "optimized_twgi",
+      "repetition": 1,
+      "original_score": 100,
+      "new_hybrid_score": 86.8,
+      "score_difference": -13.200000000000003,
+      "improvement_ratio": 0.868,
+      "detailed_evaluation": {
+        "final_score": 86.8,
+        "objective_score": 100,
+        "deepseek_score": 88.0,
+        "deepseek_reason": "该设计文本展现出高度的专业性和系统性，在多个维度上表现突出：  \n1. **专业术语**使用精准且全面（如\"cardinal orientation mapping\"、\"spatial programming\"等），体现深厚的理论储备。  \n2. **空间设计思维**具有层级化逻辑（从宏观场地分析到微观房间布局），且包含\"flexibility planning\"等前瞻性考量。  \n3. **技术细节**覆盖结构、环境、可持续性等关键领域，但工业建筑特有的物流规划、重型荷载处理等可进一步深化。  \n4. **场地分析**采用多维度矩阵（视觉/地形/交通），但工业场地特有的污染治理、噪音隔离等未明确提及。  \n5. **创新性**体现在\"adaptive spaces\"和\"microclimate assessment\"等跨学科整合，但工业建筑的类型学突破可更显著。  \n\n扣分点主要在于工业建筑特殊需求的针对性不足，但整体已达到优秀专业水平，接近工业建筑领域的标杆实践。",
+        "gpt4o_score": 68.0,
+        "gpt4o_reason": "该设计文本在专业术语的使用上较为准确，涵盖了建筑场地分析、空间组织、体量设计、技术集成等多个核心维度，展现出一定的专业深度。空间设计思维体现为系统性分解，逻辑清晰，能够覆盖工业场地建筑设计的主要环节。然而，文本整体偏向于列举通用分析和设计要点，缺乏针对工业场地的具体技术细节（如工业流程、设备布置、特殊结构需求等），技术可行性描述较为概括，未能体现出对工业建筑特殊性的深入理解。场地分析虽提及多项内容，但未见对工业用地常见问题（如物流流线、噪音控制、危险品管理等）的具体分析。创新性和实用性方面，文本未提出独特的设计策略或新颖技术，内容较为常规。整体来看，文本达到基本专业水平，有一定深度，但缺乏针对性细节和创新亮点，故评分为68分。",
+        "weights": {
+          "objective": 0.4,
+          "deepseek": 0.3,
+          "gpt4o": 0.3
+        },
+        "calculation_method": "objective:40%, deepseek:30%, gpt4o:30%",
+        "original_scores": {
+          "objective": 100,
+          "deepseek": 88.0,
+          "gpt4o": 68.0
+        }
+      },
+      "generation_time": 54.61592173576355
+    },
+    {
+      "site": "industrial_real.jpg",
+      "site_type": "industrial",
+      "method": "optimized_twgi",
+      "repetition": 2,
+      "original_score": 100,
+      "new_hybrid_score": 86.8,
+      "score_difference": -13.200000000000003,
+      "improvement_ratio": 0.868,
+      "detailed_evaluation": {
+        "final_score": 86.8,
+        "objective_score": 100,
+        "deepseek_score": 88.0,
+        "deepseek_reason": "该设计文本展现出**优秀**的专业质量，尤其在以下方面表现突出：  \n1. **专业术语**使用精准且全面（如\"cardinal orientation mapping\"、\"spatial sequence planning\"等），覆盖建筑学核心领域；  \n2. **空间设计思维**系统性强，从宏观场地分析到微观尺度关系均有逻辑性分解；  \n3. **技术细节**具体（如结构系统、环境性能等），但工业类场地特有的技术标准（如物流流线、荷载要求等）可进一步深化；  \n4. **场地分析**维度完整，但工业场地特有的污染、噪音等要素未明确提及；  \n5. **创新性**体现在\"flexibility planning\"和\"multi-use capabilities\"等前瞻性思考，但工业建筑的功能特殊性可更突出。  \n\n扣分点：工业类场地需强化生产流程、设备集成等专业考量，部分条目（如景观整合）与工业场景的适配性需验证。总体达到**高度专业水平**，略逊于顶尖工业建筑设计文本的针对性。",
+        "gpt4o_score": 68.0,
+        "gpt4o_reason": "该设计文本在专业术语使用上表现良好，涵盖了大量建筑学常用词汇（如“功能分区”、“体量策略”、“可持续性集成”等），显示出一定的专业深度。但术语多为通用表达，缺乏针对工业场地的专有词汇（如物流流线、设备布置、工业安全、工艺流程等），未能体现工业建筑的特殊性。空间设计思维较为全面，涵盖了从场地分析到空间编程、体量设计和技术集成的完整流程，显示出良好的专业框架，但缺乏对工业建筑特有空间需求的深入探讨。技术细节描述较为宏观，多为原则性表述，缺少具体可行的技术措施或参数。场地分析维度较全，但深度不足，未针对工业用地的污染、噪声、重载交通等问题作出分析。设计方案总体思路规范，创新性和实用性一般，未见突出亮点或针对工业场地的创新策略。整体上，文本具备基本的专业水平和系统性，但缺乏针对性、深度和创新，适合作为一般性设计流程参考。",
+        "weights": {
+          "objective": 0.4,
+          "deepseek": 0.3,
+          "gpt4o": 0.3
+        },
+        "calculation_method": "objective:40%, deepseek:30%, gpt4o:30%",
+        "original_scores": {
+          "objective": 100,
+          "deepseek": 88.0,
+          "gpt4o": 68.0
+        }
+      },
+      "generation_time": 54.125532150268555
+    },
+    {
+      "site": "industrial_real.jpg",
+      "site_type": "industrial",
+      "method": "optimized_twgi",
+      "repetition": 3,
+      "original_score": 100,
+      "new_hybrid_score": 86.8,
+      "score_difference": -13.200000000000003,
+      "improvement_ratio": 0.868,
+      "detailed_evaluation": {
+        "final_score": 86.8,
+        "objective_score": 100,
+        "deepseek_score": 88.0,
+        "deepseek_reason": "该设计文本展现了高度的专业性和系统性，在多个维度上表现突出：  \n1. **专业术语**使用精准且全面（如\"cardinal orientation mapping\"、\"spatial sequence planning\"等），覆盖建筑学核心领域；  \n2. **空间设计思维**具有深度，通过分层级分析（从宏观场地到微观空间关系）体现专业逻辑；  \n3. **技术细节**具体可行（如结构系统、环境性能等），但工业建筑特有的工艺流线、荷载要求等可进一步强化；  \n4. **场地分析**非常深入，尤其对微气候、地形和视觉系统的研究超出基础水平；  \n5. **创新性**体现在\"flexibility planning\"和\"multi-use capabilities\"等前瞻性思考，但工业建筑类型下的技术创新（如模块化、物流效率等）可更突出。  \n\n扣分点主要在于工业建筑特殊需求的针对性解决方案（如重型设备布局、物流动线）未充分展开，若补充这些内容可达90+水平。",
+        "gpt4o_score": 68.0,
+        "gpt4o_reason": "该设计文本在专业术语的使用上表现良好，涵盖了如“功能分区”、“建筑体量”、“环境系统”等建筑学核心概念，术语准确且具有一定深度。空间设计思维体现为系统性的分解和逻辑推演，展现了较为全面的空间组织与流线规划意识。技术细节方面，虽然涉及了结构、可持续性、环境性能等关键要素，但描述多为宏观层面，缺乏针对工业场地的具体技术措施（如重载地坪、设备布置、工业安全等），可行性和操作性不够突出。场地分析维度全面，考虑了朝向、视线、交通、地形等，但深度仍停留在分析框架，未体现对工业用地特殊性的深入挖掘。设计方案整体思路清晰，具备一定创新性和实用性，但缺乏针对工业建筑特有需求的创新表达（如生产流程优化、物流动线、设备兼容性等）。总体而言，文本展现了良好的专业基础和系统性，但在技术细节、场地针对性和创新性方面仍有提升空间。",
+        "weights": {
+          "objective": 0.4,
+          "deepseek": 0.3,
+          "gpt4o": 0.3
+        },
+        "calculation_method": "objective:40%, deepseek:30%, gpt4o:30%",
+        "original_scores": {
+          "objective": 100,
+          "deepseek": 88.0,
+          "gpt4o": 68.0
+        }
+      },
+      "generation_time": 54.140692472457886
+    },
+    {
+      "site": "residential_real.jpg",
+      "site_type": "residential",
+      "method": "optimized_twgi",
+      "repetition": 1,
+      "original_score": 99.5,
+      "new_hybrid_score": 89.6,
+      "score_difference": -9.900000000000006,
+      "improvement_ratio": 0.900502512562814,
+      "detailed_evaluation": {
+        "final_score": 89.6,
+        "objective_score": 99.5,
+        "deepseek_score": 88.0,
+        "deepseek_reason": "该设计文本展现出**优秀**的专业质量，具体表现为：  \n1. **专业术语**使用精准且全面（如\"microclimate assessment\"、\"spatial sequence planning\"等），覆盖建筑学核心领域；  \n2. **空间设计思维**系统性强，从宏观场地关系到微观人体尺度均有层级化考量；  \n3. **技术细节**具体可行（如结构系统、环境性能等），但部分条目（如可持续性措施）可进一步深化；  \n4. **场地分析**维度完整，尤其视觉矩阵与地形分析的结合体现专业深度；  \n5. **创新性**体现在\"灵活性规划\"和\"多用途能力\"等前瞻性思考，但可补充具体技术路径。  \n\n扣分点：部分技术整合（如可再生能源系统）未展开，创新方案缺乏量化验证。总体达到**高度专业水平**，接近卓越标准。",
+        "gpt4o_score": 78.0,
+        "gpt4o_reason": "该设计文本在专业术语的使用上较为准确，涵盖了建筑学中常见且重要的分析与设计维度，如日照、微气候、视线分析、功能分区、流线组织、体量策略、结构与可持续性等，显示出一定的专业深度。空间设计思维体现为对功能、流线、尺度和灵活性的多维度考量，具备良好的专业基础。技术细节方面，虽然涉及了结构、环境系统和可持续性等要点，但多为纲要式罗列，缺乏具体做法和可行性细节。场地分析内容全面，涵盖地形、交通、邻里关系等，但未见深入的数据分析或特殊场地应对策略。创新性方面，文本以常规的专业流程为主，未体现出独特的设计理念或突破性思考。整体而言，文本具备良好的专业性和系统性，但在细节深度和创新性上有提升空间。",
+        "weights": {
+          "objective": 0.4,
+          "deepseek": 0.3,
+          "gpt4o": 0.3
+        },
+        "calculation_method": "objective:40%, deepseek:30%, gpt4o:30%",
+        "original_scores": {
+          "objective": 99.5,
+          "deepseek": 88.0,
+          "gpt4o": 78.0
+        }
+      },
+      "generation_time": 54.470895528793335
+    },
+    {
+      "site": "residential_real.jpg",
+      "site_type": "residential",
+      "method": "optimized_twgi",
+      "repetition": 2,
+      "original_score": 97.5,
+      "new_hybrid_score": 88.8,
+      "score_difference": -8.700000000000003,
+      "improvement_ratio": 0.9107692307692308,
+      "detailed_evaluation": {
+        "final_score": 88.8,
+        "objective_score": 97.5,
+        "deepseek_score": 88.0,
+        "deepseek_reason": "该设计文本展现了高度的专业性和系统性，在多个维度上表现突出：  \n1. **专业术语**使用精准且全面（如\"microclimate assessment\"、\"spatial sequence planning\"等），覆盖建筑学核心领域；  \n2. **空间设计思维**具有深度，通过分层级分析（从场地定位到技术集成）体现完整的逻辑链条；  \n3. **技术细节**具体可行（如明确提及\"load-bearing strategy\"和\"daylighting optimization\"），且与设计概念紧密结合；  \n4. **场地分析**全面深入，涵盖物理环境、视觉关系和人文要素等多维度；  \n5. **创新性**体现在\"flexibility planning\"和\"adaptive spaces\"等前瞻性思考，同时保持实用性。  \n\n扣分点：部分技术集成（如可再生能源系统）未展开具体方案，且缺乏量化数据支持（如能耗模拟）。整体达到优秀水平，接近卓越。",
+        "gpt4o_score": 78.0,
+        "gpt4o_reason": "该设计文本在专业术语的使用上较为准确，涵盖了建筑学中常见的分析与设计维度，如日照、微气候、视线、交通流线、功能分区、尺度关系、结构与可持续性等，显示出较好的专业深度。空间设计思维体现为系统性的分阶段目标设定，逻辑清晰，能够指导完整的住宅建筑设计流程。技术细节方面，虽然提及了结构、环境系统和可持续性等要素，但多为纲要性描述，缺乏具体做法或参数，实际可操作性有待加强。场地分析维度较为全面，涵盖了地形、气候、交通、周边关系等，但未见对社会、文化、法规等更深层次内容的探讨。创新性方面，文本以行业通用方法为主，缺乏针对住宅场地的独特创新点或前沿理念，实用性较强但创新性一般。整体来看，文本具备良好的专业基础和一定深度，适合指导常规住宅设计，但未达到高度创新或顶尖行业水准。",
+        "weights": {
+          "objective": 0.4,
+          "deepseek": 0.3,
+          "gpt4o": 0.3
+        },
+        "calculation_method": "objective:40%, deepseek:30%, gpt4o:30%",
+        "original_scores": {
+          "objective": 97.5,
+          "deepseek": 88.0,
+          "gpt4o": 78.0
+        }
+      },
+      "generation_time": 54.26094198226929
+    },
+    {
+      "site": "residential_real.jpg",
+      "site_type": "residential",
+      "method": "optimized_twgi",
+      "repetition": 3,
+      "original_score": 95.5,
+      "new_hybrid_score": 88.0,
+      "score_difference": -7.5,
+      "improvement_ratio": 0.9214659685863874,
+      "detailed_evaluation": {
+        "final_score": 88.0,
+        "objective_score": 95.5,
+        "deepseek_score": 88.0,
+        "deepseek_reason": "该设计文本展现出**优秀**的专业质量，具体表现为：  \n1. **专业术语**使用精准且全面（如\"microclimate assessment\"、\"spatial sequence planning\"等），覆盖建筑学核心领域；  \n2. **空间设计思维**系统性强，从宏观场地分析到微观尺度关系均有逻辑性分解；  \n3. **技术细节**具体可行（如结构系统、环境性能等），但部分条目（如可持续性措施）可进一步深化；  \n4. **场地分析**维度完整（方位、地形、视觉等），但缺乏具体数据支撑的量化分析；  \n5. **创新性**体现在\"灵活性规划\"和\"多用途能力\"等前瞻性思考，但概念方案（parti）未明确突破性。  \n\n扣分点：未提供具体设计解决方案的图示或参数化说明，且部分技术条目（如可再生能源系统）未展开。整体达到**专业且有创新**的优秀水平。",
+        "gpt4o_score": 78.0,
+        "gpt4o_reason": "该设计文本在专业术语的使用上较为准确，涵盖了建筑学中常见且关键的分析与设计维度，如日照分析、视觉联系、功能分区、动线设计、尺度关系、结构系统、可持续性等，显示出较好的专业深度和系统性。空间设计思维体现为分层次、分阶段的目标设定，具备较强的专业逻辑和方法论。技术细节方面，虽然涉及了结构、环境、可持续等要素，但多为概念性表述，缺乏具体参数或实施细节，实际可行性描述不够充分。场地分析维度全面，但未见对特定场地的深入剖析或独特问题的应对策略。设计方案整体框架完整，创新性体现在多维度整合与弹性空间规划，但缺乏针对住宅场地的独特创新亮点或前沿技术应用。总体而言，文本体现出良好的专业水平和一定深度，但在细节具体性、创新性和场地针对性方面尚有提升空间。",
+        "weights": {
+          "objective": 0.4,
+          "deepseek": 0.3,
+          "gpt4o": 0.3
+        },
+        "calculation_method": "objective:40%, deepseek:30%, gpt4o:30%",
+        "original_scores": {
+          "objective": 95.5,
+          "deepseek": 88.0,
+          "gpt4o": 78.0
+        }
+      },
+      "generation_time": 54.41292667388916
+    },
+    {
+      "site": "villa_real.jpg",
+      "site_type": "villa",
+      "method": "optimized_twgi",
+      "repetition": 1,
+      "original_score": 100,
+      "new_hybrid_score": 86.8,
+      "score_difference": -13.200000000000003,
+      "improvement_ratio": 0.868,
+      "detailed_evaluation": {
+        "final_score": 86.8,
+        "objective_score": 100,
+        "deepseek_score": 88.0,
+        "deepseek_reason": "该设计文本展现了高度的专业性和系统性，在多个维度上表现突出：  \n1. **专业术语**使用精准且全面（如\"cardinal orientation mapping\"、\"spatial programming\"等），体现了深厚的理论储备。  \n2. **空间设计思维**具有清晰的层级（从宏观场地分析到微观房间布局），且包含\"flexibility planning\"等前瞻性考量。  \n3. **技术细节**覆盖结构、环境性能、可持续性等关键领域，但未提及具体材料参数或构造节点，可进一步深化。  \n4. **场地分析**非常全面（微气候、视线分析、地形排水等），但缺乏具体数据支撑的量化分析。  \n5. **创新性**体现在\"visual connectivity matrix\"等方法论的应用，但方案生成逻辑可更突出原创概念。  \n\n扣分点主要在于未完全展开技术实施细节（如结构跨度计算、设备整合），且缺乏对当地规范/文脉的针对性回应。整体达到优秀水平，接近卓越标准。",
+        "gpt4o_score": 68.0,
+        "gpt4o_reason": "该设计文本在专业术语的使用上较为准确，涵盖了建筑设计常用的分析和设计维度，如场地分析、空间编程、体量推敲、技术集成等，显示出一定的专业深度。空间设计思维具备系统性，能体现出对别墅项目多维度的考量。技术细节方面，虽然列举了关键技术点（如结构体系、可持续性、环境系统等），但描述较为笼统，缺乏针对villa项目的具体技术实现细节和可行性分析。场地分析维度较全，但深度不足，未体现对实际场地特征的针对性解读。设计方案的创新性和实用性未有突出表现，内容更偏向流程和框架描述，缺乏独特的设计策略或创新亮点。整体来看，文本展现了良好的专业基础，但在细节深度、创新性和针对性方面尚有提升空间。",
+        "weights": {
+          "objective": 0.4,
+          "deepseek": 0.3,
+          "gpt4o": 0.3
+        },
+        "calculation_method": "objective:40%, deepseek:30%, gpt4o:30%",
+        "original_scores": {
+          "objective": 100,
+          "deepseek": 88.0,
+          "gpt4o": 68.0
+        }
+      },
+      "generation_time": 55.40704917907715
+    },
+    {
+      "site": "villa_real.jpg",
+      "site_type": "villa",
+      "method": "optimized_twgi",
+      "repetition": 2,
+      "original_score": 100,
+      "new_hybrid_score": 86.8,
+      "score_difference": -13.200000000000003,
+      "improvement_ratio": 0.868,
+      "detailed_evaluation": {
+        "final_score": 86.8,
+        "objective_score": 100,
+        "deepseek_score": 88.0,
+        "deepseek_reason": "该设计文本展现了高度的专业性和系统性，在多个维度上表现突出：  \n1. **专业术语**使用精准且全面，涵盖建筑学各核心领域（如\"cardinal orientation mapping\"、\"spatial programming\"等）；  \n2. **空间设计思维**具有深度，通过分层级分析（从宏观场地到微观房间尺度）体现专业逻辑；  \n3. **技术细节**具体可行，尤其在环境性能（如微气候评估）和结构系统设计方面；  \n4. **场地分析**全面覆盖物理、视觉和社会层面，但缺乏具体数据支撑（如日照模拟结果）；  \n5. **创新性**体现在\"flexibility planning\"和\"adaptive spaces\"等前瞻性考量，但概念方案未展示突破性手法。  \n扣分点：未提供具体技术参数（如结构跨度、材料U值）和设计图示，部分条目（如景观整合）描述较笼统。整体达到优秀水平，接近卓越。",
+        "gpt4o_score": 68.0,
+        "gpt4o_reason": "该设计文本在专业术语的使用和空间设计思维上表现较好，涵盖了建筑设计的多个核心维度（如场地分析、空间编程、体量设计、技术集成等），术语准确，逻辑清晰，显示出一定的专业深度。空间组织、流线设计、功能分区等方面的思考体现了建筑学的基本空间逻辑。  \n然而，文本整体偏向于列举通用分析和设计要点，缺乏针对villa场地的具体技术细节和可行性描述（如结构体系、材料选型、具体气候策略等）。场地分析虽涉及多项内容，但未见深入的本地化剖析和具体数据支撑。创新性和实用性层面，文本更偏向标准流程，缺乏独特的设计策略或创新亮点。  \n总体而言，文本达到了基本专业水平，具备一定深度，但在细节、创新和针对性上尚有提升空间。",
+        "weights": {
+          "objective": 0.4,
+          "deepseek": 0.3,
+          "gpt4o": 0.3
+        },
+        "calculation_method": "objective:40%, deepseek:30%, gpt4o:30%",
+        "original_scores": {
+          "objective": 100,
+          "deepseek": 88.0,
+          "gpt4o": 68.0
+        }
+      },
+      "generation_time": 54.49640393257141
+    },
+    {
+      "site": "villa_real.jpg",
+      "site_type": "villa",
+      "method": "optimized_twgi",
+      "repetition": 3,
+      "original_score": 100,
+      "new_hybrid_score": 86.8,
+      "score_difference": -13.200000000000003,
+      "improvement_ratio": 0.868,
+      "detailed_evaluation": {
+        "final_score": 86.8,
+        "objective_score": 100,
+        "deepseek_score": 88.0,
+        "deepseek_reason": "该设计文本展现了高度的专业性和系统性，在多个维度上表现突出：  \n1. **专业术语**使用精准且全面，覆盖建筑设计的核心领域（如\"cardinal orientation mapping\"、\"spatial programming\"等）；  \n2. **空间设计思维**具有深度，通过层级化分析（如功能分区、流线优化）体现专业逻辑；  \n3. **技术细节**具体可行，涉及结构、环境性能等硬性指标，但部分子系统（如机电）可进一步细化；  \n4. **场地分析**全面且结构化，整合了自然与人文要素（如微气候、视觉矩阵）；  \n5. **创新性**体现在\"灵活性规划\"和\"可持续性整合\"等前瞻性考量，但方案落地性需结合具体案例验证。  \n扣分点：未明确提及文化/历史语境响应，且技术章节未完整收尾（如缺失材料构造节点等细节）。整体达到优秀水平，接近卓越。",
+        "gpt4o_score": 68.0,
+        "gpt4o_reason": "该设计文本在专业术语的使用上较为准确，涵盖了建筑设计中常见的分析和设计子目标，体现了较好的空间设计思维和组织能力。文本对场地分析、空间编程、体量设计、技术集成等维度均有涉及，显示出一定的专业深度。然而，内容多为通用性条目，缺乏针对villa场地的具体技术细节和可行性描述，未体现出对实际场地条件的深入分析（如具体地形、气候、周边环境等）。创新性和实用性方面也较为一般，未见独特设计策略或新颖空间组织方式。整体而言，文本展现了基本的专业水平和一定的深度，但尚未达到优秀及以上的标准。",
+        "weights": {
+          "objective": 0.4,
+          "deepseek": 0.3,
+          "gpt4o": 0.3
+        },
+        "calculation_method": "objective:40%, deepseek:30%, gpt4o:30%",
+        "original_scores": {
+          "objective": 100,
+          "deepseek": 88.0,
+          "gpt4o": 68.0
+        }
+      },
+      "generation_time": 54.526585817337036
+    },
+    {
+      "site": "commercial_real.jpg",
+      "site_type": "commercial",
+      "method": "text_only_twgi",
+      "repetition": 1,
+      "original_score": 79.0,
+      "new_hybrid_score": 73.6,
+      "score_difference": -5.400000000000006,
+      "improvement_ratio": 0.9316455696202531,
+      "detailed_evaluation": {
+        "final_score": 73.6,
+        "objective_score": 79.0,
+        "deepseek_score": 78.0,
+        "deepseek_reason": "该设计文本展现了良好的专业水平，尤其在空间设计思维（如功能分区、流线规划）和技术细节（如结构工程、环境控制）方面较为深入。专业术语使用准确，场地分析涵盖了环境、地形和周边要素，但缺乏对商业场地特殊需求（如客流量、商业业态适配性）的针对性探讨。设计方案逻辑清晰但创新性一般，未突出商业建筑的独特性。整体达到良好标准，但离优秀尚有提升空间。",
+        "gpt4o_score": 62.0,
+        "gpt4o_reason": "该文本在专业术语的使用上较为准确，涵盖了如“功能分区”、“流线设计”、“体量策略”、“环境控制”等常见建筑学术语，但整体深度有限，缺乏更高级或细致的术语应用。空间设计思维表现为标准流程，展示了基本的空间组织和流线考虑，但未体现出复杂的空间关系或创新性的空间体验。技术细节部分仅停留在宏观层面，未涉及具体的结构体系、材料选择、能耗计算等可行性细节。场地分析虽提及气候、地形和周边环境，但分析深度不足，未体现对商业场地特性的针对性理解。设计方案整体思路清晰，但创新性和实用性表现平平，缺乏针对商业建筑的特色策略和创新亮点。整体来看，文本达到了基本的专业水平，但未能展现出更高层次的专业深度和创新性。",
+        "weights": {
+          "objective": 0.4,
+          "deepseek": 0.3,
+          "gpt4o": 0.3
+        },
+        "calculation_method": "objective:40%, deepseek:30%, gpt4o:30%",
+        "original_scores": {
+          "objective": 79.0,
+          "deepseek": 78.0,
+          "gpt4o": 62.0
+        }
+      },
+      "generation_time": 68.26932406425476
+    },
+    {
+      "site": "commercial_real.jpg",
+      "site_type": "commercial",
+      "method": "text_only_twgi",
+      "repetition": 2,
+      "original_score": 63.5,
+      "new_hybrid_score": 66.5,
+      "score_difference": 3.0,
+      "improvement_ratio": 1.047244094488189,
+      "detailed_evaluation": {
+        "final_score": 66.5,
+        "objective_score": 63.5,
+        "deepseek_score": 75.0,
+        "deepseek_reason": "该设计文本展现了良好的专业基础，尤其在空间设计思维（如功能分区、流线组织）和技术细节（材料选择、可持续性考量）方面表现突出。术语使用准确，场地分析覆盖了关键要素（地理、环境、光照等），但未深入探讨具体数据或量化分析。创新性体现在绿色立面和结构系统设想，但未展开技术可行性论证。整体符合商业建筑设计的专业要求，但缺乏突破性解决方案或深度技术论证，属于\"良好\"范畴。",
+        "gpt4o_score": 62.0,
+        "gpt4o_reason": "该设计文本在专业术语的使用上较为准确，涵盖了场地分析、功能分区、流线组织、材料选择和技术集成等建筑设计的核心要素，体现了基本的空间设计思维和流程。文本能够体现对商业建筑常见需求（如功能分区、流线、采光等）的关注，具有一定的专业深度。但整体内容较为泛泛，缺乏对具体技术细节的深入阐述（如具体材料性能、结构体系选择的理由、能耗控制的具体措施等），技术可行性和创新性表达不足。场地分析层面仅停留在一般性描述，未体现对商业场地特有问题（如人流动线、商业氛围营造、交通组织等）的深入思考。部分内容（如结构系统）提及新材料，但未结合实际案例或具体做法，缺乏可操作性。整体属于基本专业水平，尚有提升空间。",
+        "weights": {
+          "objective": 0.4,
+          "deepseek": 0.3,
+          "gpt4o": 0.3
+        },
+        "calculation_method": "objective:40%, deepseek:30%, gpt4o:30%",
+        "original_scores": {
+          "objective": 63.5,
+          "deepseek": 75.0,
+          "gpt4o": 62.0
+        }
+      },
+      "generation_time": 53.4964919090271
+    },
+    {
+      "site": "commercial_real.jpg",
+      "site_type": "commercial",
+      "method": "text_only_twgi",
+      "repetition": 3,
+      "original_score": 55.5,
+      "new_hybrid_score": 63.3,
+      "score_difference": 7.799999999999997,
+      "improvement_ratio": 1.1405405405405404,
+      "detailed_evaluation": {
+        "final_score": 63.3,
+        "objective_score": 55.5,
+        "deepseek_score": 75.0,
+        "deepseek_reason": "该设计文本展现了良好的专业基础，尤其在空间设计思维（如功能分区、动线规划）和场地分析（地形、环境因素）方面较为深入。技术细节（如材料选择、结构系统）提及但未充分展开，创新性仅隐含在流程中而未明确体现。术语使用准确但缺乏深度（如未说明具体结构系统类型）。整体达到专业水平，但技术可行性和创新性需进一步深化。",
+        "gpt4o_score": 62.0,
+        "gpt4o_reason": "该设计文本展现了基本的建筑学专业流程，涵盖了场地分析、功能需求、环境因素、空间编程、材料选择及结构系统等主要环节，专业术语使用较为准确，但深度有限。空间设计思维表现为流程化、模块化，缺乏具体的空间组织和创新表达。技术细节描述较为笼统，如“3D建模”、“结构系统测试”等，缺乏具体做法和可行性分析。场地分析层面仅停留在一般性描述，未体现对商业场地特有问题（如人流组织、商业动线、可达性等）的深入剖析。设计方案整体创新性和实用性表达不足，缺乏针对商业建筑的特色策略。整体属于基本专业水平，尚有提升空间。",
+        "weights": {
+          "objective": 0.4,
+          "deepseek": 0.3,
+          "gpt4o": 0.3
+        },
+        "calculation_method": "objective:40%, deepseek:30%, gpt4o:30%",
+        "original_scores": {
+          "objective": 55.5,
+          "deepseek": 75.0,
+          "gpt4o": 62.0
+        }
+      },
+      "generation_time": 52.692553758621216
+    },
+    {
+      "site": "industrial_real.jpg",
+      "site_type": "industrial",
+      "method": "text_only_twgi",
+      "repetition": 1,
+      "original_score": 56.0,
+      "new_hybrid_score": 56.3,
+      "score_difference": 0.29999999999999716,
+      "improvement_ratio": 1.0053571428571428,
+      "detailed_evaluation": {
+        "final_score": 56.3,
+        "objective_score": 56.0,
+        "deepseek_score": 65.0,
+        "deepseek_reason": "1. **专业术语**：使用基本准确（如\"topography\"、\"zoning\"），但缺乏工业建筑特有的术语（如\"clear span\"、\"load-bearing capacity\"）。  \n2. **空间设计思维**：提及功能分区和流线，但未深入工业建筑的空间效率或物流需求（如生产线布局、仓储高度）。  \n3. **技术细节**：泛泛而谈结构与环境系统，未具体到工业建筑的技术要求（如防火分区、设备荷载）。  \n4. **场地分析**：涵盖基础要素（朝向、地形），但未针对工业用地特性（如污染土壤、货运通道）展开。  \n5. **创新性与实用性**：方案偏向通用设计，缺乏工业类项目的针对性创新（如模块化厂房、能源回收系统）。  \n\n**总结**：达到基本专业水平，但未体现工业建筑的专业深度，技术可行性存疑。",
+        "gpt4o_score": 48.0,
+        "gpt4o_reason": "该设计文本整体上仅达到较为基础的建筑设计描述，未能体现出工业类场地的专业深度。  \n1. **专业术语使用的准确性和深度**：文本多用通用建筑术语，缺乏针对工业建筑的专有词汇（如生产流程、物流动线、厂房跨度、设备基础、工业安全等），术语层次较浅。  \n2. **空间设计思维的专业水平**：空间组织思路偏向通用型公共建筑，对工业场地特有的生产、仓储、运输、设备布置等空间需求未有体现。  \n3. **技术细节的具体性和可行性**：技术描述非常笼统，未涉及工业建筑常见的结构体系（如大跨度钢结构）、地坪、通风排烟、耐火分区、设备进出等关键技术细节，缺乏可操作性。  \n4. **场地分析的深入程度**：场地分析仅停留在常规层面，未考虑工业用地常见的如交通组织、噪声、污染防控、原材料与成品流线、厂区安全等深层次内容。  \n5. **设计方案的创新性和实用性**：缺乏针对工业建筑的创新点和实际可行的解决方案，内容较为模板化。  \n\n整体来看，文本仅达到基本的建筑学常识水平，未能体现工业建筑设计的专业性和深度，因此评分略低于及格线。",
+        "weights": {
+          "objective": 0.4,
+          "deepseek": 0.3,
+          "gpt4o": 0.3
+        },
+        "calculation_method": "objective:40%, deepseek:30%, gpt4o:30%",
+        "original_scores": {
+          "objective": 56.0,
+          "deepseek": 65.0,
+          "gpt4o": 48.0
+        }
+      },
+      "generation_time": 52.63631057739258
+    },
+    {
+      "site": "industrial_real.jpg",
+      "site_type": "industrial",
+      "method": "text_only_twgi",
+      "repetition": 2,
+      "original_score": 100,
+      "new_hybrid_score": 82.9,
+      "score_difference": -17.099999999999994,
+      "improvement_ratio": 0.8290000000000001,
+      "detailed_evaluation": {
+        "final_score": 82.9,
+        "objective_score": 100,
+        "deepseek_score": 75.0,
+        "deepseek_reason": "该设计文本在专业术语使用（如\"Cardinal Orientation Mapping\"、\"Visual Connectivity Matrix\"）和技术细节（如地形分析、功能分区）方面表现出较强的专业性，符合工业场地设计的基本要求。空间设计思维通过层级化路径和序列规划得到体现，场地分析维度较全面（5项细分）。但设计方案的创新性未充分展开（仅提到\"Architectural Parti\"即中断），且缺乏具体材料、结构或可持续性技术说明，限制了其深度。整体达到良好水平，但未突破工业建筑的常规处理模式。",
+        "gpt4o_score": 68.0,
+        "gpt4o_reason": "该设计文本在专业术语的使用上较为准确，如“卡迪纳尔朝向映射”、“视觉连通矩阵”、“功能分区”、“空间序列规划”等，显示出一定的建筑学专业基础，但整体表达偏向通用，缺乏针对工业场地的专有术语和深度分析（如对工业物流流线、设备布置、生产安全、厂区功能分区等未有具体体现）。空间设计思维较为系统，涵盖了场地分析、空间组织、流线设计等基本要素，但创新性和针对性不足，未体现工业建筑特有的技术细节（如结构体系、材料选择、设备进出流线、环境影响等）。场地分析部分有一定深度，但未能结合工业用地的特殊需求。技术细节和可行性描述较为泛泛，缺乏具体可操作的措施。整体方案实用性尚可，但创新性一般。整体达到基本专业水平，部分内容有一定深度，但未能体现工业建筑设计的专业难点和创新点。",
+        "weights": {
+          "objective": 0.4,
+          "deepseek": 0.3,
+          "gpt4o": 0.3
+        },
+        "calculation_method": "objective:40%, deepseek:30%, gpt4o:30%",
+        "original_scores": {
+          "objective": 100,
+          "deepseek": 75.0,
+          "gpt4o": 68.0
+        }
+      },
+      "generation_time": 53.28534293174744
+    },
+    {
+      "site": "industrial_real.jpg",
+      "site_type": "industrial",
+      "method": "text_only_twgi",
+      "repetition": 3,
+      "original_score": 77.5,
+      "new_hybrid_score": 70.9,
+      "score_difference": -6.599999999999994,
+      "improvement_ratio": 0.9148387096774194,
+      "detailed_evaluation": {
+        "final_score": 70.9,
+        "objective_score": 77.5,
+        "deepseek_score": 75.0,
+        "deepseek_reason": "该设计文本展现了良好的专业基础，尤其在空间设计思维（如功能分区、流线优化）和场地分析（如地形利用、视觉连接）方面有系统性思考。术语使用准确（如\"topographic utilization\"、\"adjacency relationships\"），技术细节虽未深入但框架完整。创新性体现在空间序列规划和尺度关系处理上，但工业场地特性（如荷载、工艺流程）的针对性解决方案不足，且未完成最后一步\"Flexibility\"的阐述，影响可行性评估。整体达到专业且有深度的水平，但未突破工业建筑的特殊性要求。",
+        "gpt4o_score": 58.0,
+        "gpt4o_reason": "该设计文本在空间设计思维和场地分析方面展现了一定的专业基础，能够覆盖建筑设计的基本流程和要点，使用了一些常见的专业术语，如“视觉连通性”、“功能分区”、“流线优化”等，显示出一定的建筑学素养。然而，文本整体较为笼统，缺乏针对industrial（工业类）场地的具体分析和技术细节，未体现工业建筑常见的特殊需求（如生产流程、设备布置、结构与材料选型、消防安全、物流动线等）。专业术语的使用深度有限，技术可行性描述不足，创新性和实用性未有突出表现。整体达到基本专业水平，但未能深入工业建筑设计的核心要点。",
+        "weights": {
+          "objective": 0.4,
+          "deepseek": 0.3,
+          "gpt4o": 0.3
+        },
+        "calculation_method": "objective:40%, deepseek:30%, gpt4o:30%",
+        "original_scores": {
+          "objective": 77.5,
+          "deepseek": 75.0,
+          "gpt4o": 58.0
+        }
+      },
+      "generation_time": 52.65709185600281
+    },
+    {
+      "site": "residential_real.jpg",
+      "site_type": "residential",
+      "method": "text_only_twgi",
+      "repetition": 1,
+      "original_score": 47.0,
+      "new_hybrid_score": 55.7,
+      "score_difference": 8.700000000000003,
+      "improvement_ratio": 1.1851063829787234,
+      "detailed_evaluation": {
+        "final_score": 55.7,
+        "objective_score": 47.0,
+        "deepseek_score": 65.0,
+        "deepseek_reason": "该设计文本展现了基本的专业框架，涵盖了场地分析、功能分区、空间规划等核心内容，但存在以下不足：  \n1. **专业术语**使用较基础，缺乏深度（如未提及具体结构体系或节能技术术语）；  \n2. **空间设计思维**逻辑清晰但未体现差异化策略（如居住类场地的特殊需求分析不足）；  \n3. **技术细节**较笼统（如材料选择未说明具体性能参数或构造节点）；  \n4. **场地分析**仅停留在宏观环境，未深入地形、日照或邻里关系等居住设计关键因素；  \n5. **创新性**不足，方案偏向流程化描述，未提出独特设计理念或技术解决方案。  \n整体达到及格以上水平，但需深化专业细节和场地响应性。",
+        "gpt4o_score": 58.0,
+        "gpt4o_reason": "该设计文本展现了一定的建筑学专业基础，涵盖了场地踏勘、环境分析、功能分区、流线组织、材料选择等常规设计流程，术语使用基本准确。但整体内容仍偏于通用和表面，缺乏针对住宅项目的深入空间设计思维（如居住单元布局、私密性与公共性、社区空间等专业探讨），技术细节（如结构体系、节能措施、具体材料性能等）较为笼统，缺乏可操作性。场地分析层面仅停留在观察和记录，未见对地形、朝向、噪音、交通等具体住宅场地要素的深入剖析。创新性和实用性方面表现一般，未体现出对住宅类型独特需求的创新回应。整体属于基本专业水平，尚有较大提升空间。",
+        "weights": {
+          "objective": 0.4,
+          "deepseek": 0.3,
+          "gpt4o": 0.3
+        },
+        "calculation_method": "objective:40%, deepseek:30%, gpt4o:30%",
+        "original_scores": {
+          "objective": 47.0,
+          "deepseek": 65.0,
+          "gpt4o": 58.0
+        }
+      },
+      "generation_time": 53.49605321884155
+    },
+    {
+      "site": "residential_real.jpg",
+      "site_type": "residential",
+      "method": "text_only_twgi",
+      "repetition": 2,
+      "original_score": 89.5,
+      "new_hybrid_score": 79.9,
+      "score_difference": -9.599999999999994,
+      "improvement_ratio": 0.8927374301675979,
+      "detailed_evaluation": {
+        "final_score": 79.9,
+        "objective_score": 89.5,
+        "deepseek_score": 85.0,
+        "deepseek_reason": "该设计文本展现了较高的专业水平，尤其在空间设计思维和技术细节方面表现突出。专业术语使用准确且深入，如\"Cardinal Orientation Mapping\"和\"Visual Connectivity Matrix\"等概念的应用，体现了对建筑物理环境的深刻理解。场地分析维度全面（地形、交通、视线等），且与设计方案逻辑紧密关联。创新性体现在将环境数据转化为设计策略（如日照优化），但实用性需更多施工层面的技术补充（如材料、结构节点）。整体达到优秀标准，若增加具体技术参数或案例对标可进一步提升。",
+        "gpt4o_score": 62.0,
+        "gpt4o_reason": "该设计文本展现了一定的建筑学专业基础，能够使用如“功能分区”“流线组织”“可视性矩阵”等术语，专业术语总体准确，但深度和细致度有限。空间设计思维体现为对空间层次、流线和功能关系的关注，达到基本专业水准，但缺乏更深入的空间体验、尺度感和居住行为分析。技术细节部分多为方法论描述，缺乏具体的结构、材料、节能、可持续性等可行性细节。场地分析涉及朝向、可视性、邻里关系、交通和地形，覆盖面较广，但分析深度和与住宅类型的结合不够深入。创新性方面，方法较为常规，缺乏针对住宅场地的独特见解或创新策略，实用性尚可。整体而言，文本达到基本专业水平，但在细节、深度和创新性方面有较大提升空间。",
+        "weights": {
+          "objective": 0.4,
+          "deepseek": 0.3,
+          "gpt4o": 0.3
+        },
+        "calculation_method": "objective:40%, deepseek:30%, gpt4o:30%",
+        "original_scores": {
+          "objective": 89.5,
+          "deepseek": 85.0,
+          "gpt4o": 62.0
+        }
+      },
+      "generation_time": 53.41036939620972
+    },
+    {
+      "site": "residential_real.jpg",
+      "site_type": "residential",
+      "method": "text_only_twgi",
+      "repetition": 3,
+      "original_score": 69.5,
+      "new_hybrid_score": 68.9,
+      "score_difference": -0.5999999999999943,
+      "improvement_ratio": 0.9913669064748202,
+      "detailed_evaluation": {
+        "final_score": 68.9,
+        "objective_score": 69.5,
+        "deepseek_score": 75.0,
+        "deepseek_reason": "该设计文本展现了良好的专业基础，尤其在空间设计思维（如功能分区、流线设计）和技术细节（如结构系统、环境系统）方面有清晰表述。术语使用准确，场地分析涵盖了环境、视觉和交通等关键维度。不足之处在于创新性体现较弱（如未提出突破性解决方案），且技术细节的可行性论证（如具体材料或构造节点）可进一步深化。整体达到良好水平，但未达到优秀标准。",
+        "gpt4o_score": 62.0,
+        "gpt4o_reason": "该设计文本在专业术语的使用上较为准确，涵盖了如“环境扫描”、“视觉联系”、“功能分区”、“建筑体量”、“结构体系”等建筑学常用术语，体现出一定的专业深度。然而，整体内容偏于通用和概述，缺乏针对住宅场地的具体分析和细节。例如，空间设计思维仅停留在一般性的功能分区和流线组织，未体现住宅空间的人性化、私密性、社区互动等关键要素。技术细节方面，虽然提及结构、环境与可持续性，但未给出具体做法或系统选择，缺乏可行性论证。场地分析层面，未深入探讨住宅用地常见的日照、噪声、交通、景观等问题。创新性和实用性方面，方案较为常规，未见独特见解或创新策略。整体达到了基本的专业水平，但未能展现更高层次的专业深度与创新。",
+        "weights": {
+          "objective": 0.4,
+          "deepseek": 0.3,
+          "gpt4o": 0.3
+        },
+        "calculation_method": "objective:40%, deepseek:30%, gpt4o:30%",
+        "original_scores": {
+          "objective": 69.5,
+          "deepseek": 75.0,
+          "gpt4o": 62.0
+        }
+      },
+      "generation_time": 53.790099143981934
+    },
+    {
+      "site": "villa_real.jpg",
+      "site_type": "villa",
+      "method": "text_only_twgi",
+      "repetition": 1,
+      "original_score": 27.0,
+      "new_hybrid_score": 44.7,
+      "score_difference": 17.700000000000003,
+      "improvement_ratio": 1.6555555555555557,
+      "detailed_evaluation": {
+        "final_score": 44.7,
+        "objective_score": 27.0,
+        "deepseek_score": 65.0,
+        "deepseek_reason": "该设计文本在专业术语使用（如\"massing and formfinding\"）和基本流程框架（场地分析、功能规划等）上达到了及格水平，但存在以下不足：  \n1. **技术细节**缺乏具体数据（如材料规格、构造节点）；  \n2. **场地分析**仅列出通用要素（日照、风向），未体现场地特殊性；  \n3. **创新性**和**空间思维**未展示独特解决方案或深化逻辑。  \n整体符合基础专业要求，但深度和针对性不足，未达到良好标准。",
+        "gpt4o_score": 48.0,
+        "gpt4o_reason": "该设计文本仅停留在建筑设计的基本流程描述，缺乏具体的专业术语和深入分析。例如，“massing and formfinding”“programming”等术语虽被提及，但未结合villa类型进行有针对性的空间设计思考。空间组织、流线、私密性与开放性等别墅设计核心要素未有具体阐述。技术细节如结构体系、材料选择、节能措施、施工可行性等完全未涉及。场地分析仅泛泛而谈，没有体现对实际地形、气候、景观资源等的深入理解。创新性和实用性也未有体现，方案缺乏针对性和独特性。整体来看，文本仅具备入门级建筑学知识，未达到基本专业水平。",
+        "weights": {
+          "objective": 0.4,
+          "deepseek": 0.3,
+          "gpt4o": 0.3
+        },
+        "calculation_method": "objective:40%, deepseek:30%, gpt4o:30%",
+        "original_scores": {
+          "objective": 27.0,
+          "deepseek": 65.0,
+          "gpt4o": 48.0
+        }
+      },
+      "generation_time": 53.055588245391846
+    },
+    {
+      "site": "villa_real.jpg",
+      "site_type": "villa",
+      "method": "text_only_twgi",
+      "repetition": 2,
+      "original_score": 97.0,
+      "new_hybrid_score": 84.7,
+      "score_difference": -12.299999999999997,
+      "improvement_ratio": 0.8731958762886598,
+      "detailed_evaluation": {
+        "final_score": 84.7,
+        "objective_score": 97.0,
+        "deepseek_score": 85.0,
+        "deepseek_reason": "该设计文本展现了较高的专业水平，尤其在空间设计思维和技术细节方面表现突出。专业术语使用准确且深入（如“Cardinal Orientation Mapping”“Visual Connectivity Matrix”），体现了对场地分析的全面性（如地形、视线、微气候等）。设计方案兼顾创新性与实用性（如“Flexibility Planning”“Architectural Parti”），但未完全展开技术可行性（如结构、材料节点）和部分环节的深度（如室内空间规划未完成）。整体达到优秀标准，接近卓越，但需补充完整性和部分深化内容。",
+        "gpt4o_score": 68.0,
+        "gpt4o_reason": "该设计文本在专业术语的使用上较为准确，涵盖了如“功能分区”、“流线组织”、“体量策略”、“建筑意向（parti）”等建筑学核心概念，显示出一定的专业深度。然而，整体内容偏于通用，缺乏针对villa（别墅）类型的专属空间设计思维和细节探讨。例如，未涉及别墅常见的私密性处理、室内外空间渗透、景观与建筑一体化等关键议题。技术细节层面多为原则性描述，缺乏具体做法和可行性分析，如结构体系、材料选择、节能策略等均未展开。场地分析虽提及多项要素，但未体现深入的本地化或案例化分析。创新性和实用性方面，方案较为常规，未见对villa类型的独特创新。整体来看，文本具备基本的专业框架和术语，但深度和针对性不足，尚未达到“良好”标准。",
+        "weights": {
+          "objective": 0.4,
+          "deepseek": 0.3,
+          "gpt4o": 0.3
+        },
+        "calculation_method": "objective:40%, deepseek:30%, gpt4o:30%",
+        "original_scores": {
+          "objective": 97.0,
+          "deepseek": 85.0,
+          "gpt4o": 68.0
+        }
+      },
+      "generation_time": 53.68832230567932
+    },
+    {
+      "site": "villa_real.jpg",
+      "site_type": "villa",
+      "method": "text_only_twgi",
+      "repetition": 3,
+      "original_score": 47.0,
+      "new_hybrid_score": 61.7,
+      "score_difference": 14.700000000000003,
+      "improvement_ratio": 1.3127659574468085,
+      "detailed_evaluation": {
+        "final_score": 61.7,
+        "objective_score": 47.0,
+        "deepseek_score": 85.0,
+        "deepseek_reason": "该设计文本展现了高度的专业性和系统性，尤其在空间设计思维（如功能分区、流线层次）和技术整合（结构、环境系统、可持续性）方面表现出色。专业术语使用准确且具有深度（如“空间序列规划”“环境性能优化”），场地分析虽未展开但框架完整。创新性体现在“弹性规划”和“高性能设计”的融合，但缺乏具体案例或技术参数支撑（如材料性能数据、能源模型），因此未达到卓越级别。整体符合优秀标准，具备示范性专业水平。",
+        "gpt4o_score": 58.0,
+        "gpt4o_reason": "该文本在专业术语的使用上表现出一定的准确性，如“空间分析”、“功能分区”、“流线”、“体量”、“结构系统”、“环境系统”等，显示了基本的建筑学专业素养。然而，术语深度有限，缺乏更细致的专业表达（如具体的结构体系类型、节能技术、材料选择等）。空间设计思维较为泛泛，未体现针对villa（别墅）类型的空间组织特色或创新性。技术细节描述较为抽象，缺少具体可行的实施建议。场地分析仅提及方向、视线与交通，未深入探讨地形、气候、景观等对设计的影响。整体方案强调整合性和高性能，但缺乏针对villa项目的创新性和实用性细节。整体来看，文本达到基本的专业水平，但深度和针对性不足，创新性较弱。",
+        "weights": {
+          "objective": 0.4,
+          "deepseek": 0.3,
+          "gpt4o": 0.3
+        },
+        "calculation_method": "objective:40%, deepseek:30%, gpt4o:30%",
+        "original_scores": {
+          "objective": 47.0,
+          "deepseek": 85.0,
+          "gpt4o": 58.0
+        }
+      },
+      "generation_time": 52.95071005821228
+    },
+    {
+      "site": "commercial_real.jpg",
+      "site_type": "commercial",
+      "method": "gpt4o_baseline",
+      "repetition": 1,
+      "original_score": 100,
+      "new_hybrid_score": 84.1,
+      "score_difference": -15.900000000000006,
+      "improvement_ratio": 0.841,
+      "detailed_evaluation": {
+        "final_score": 84.1,
+        "objective_score": 100,
+        "deepseek_score": 85.0,
+        "deepseek_reason": "该设计文本展现了高度的专业性和系统性，尤其在场地分析（如方位映射、微气候评估）和空间编程（功能分区、流线设计）方面表现出深度。专业术语使用准确（如\"Cardinal Orientation Mapping\"、\"Visual Connectivity Matrix\"），技术细节具体可行（如排水策略、垂直交通优化），且创新性体现在视觉连接矩阵和地形整合设计中。但未提供具体方案图示或构造节点详述，限制了技术可行性的完整评估，故未达卓越级。",
+        "gpt4o_score": 62.0,
+        "gpt4o_reason": "该设计文本在专业术语的使用上较为准确，涵盖了如“卡迪纳尔朝向”、“视觉连通矩阵”、“功能分区”、“流线等级”等建筑学常用表达，显示出一定的专业基础。空间设计思维方面，能够体现出对空间组织、流线、视线、场地环境等多维度的考量，具备基本的建筑空间逻辑。技术细节层面，虽然提及了诸如“排水策略”、“微气候分析”、“交通接入”等内容，但具体措施和实现方法较为笼统，缺乏深入的技术可行性分析。场地分析的维度较为全面，但深度有限，未见对商业场地特有问题（如人流动线、商业氛围营造、运营需求等）的深入探讨。创新性和实用性方面，文本以通用框架为主，缺乏针对性创新点和具体实操建议。整体来看，文本具备基本的建筑专业素养，但在深度、细节和创新性方面有较大提升空间。",
+        "weights": {
+          "objective": 0.4,
+          "deepseek": 0.3,
+          "gpt4o": 0.3
+        },
+        "calculation_method": "objective:40%, deepseek:30%, gpt4o:30%",
+        "original_scores": {
+          "objective": 100,
+          "deepseek": 85.0,
+          "gpt4o": 62.0
+        }
+      },
+      "generation_time": 27.76750946044922
+    },
+    {
+      "site": "commercial_real.jpg",
+      "site_type": "commercial",
+      "method": "gpt4o_baseline",
+      "repetition": 2,
+      "original_score": 99.0,
+      "new_hybrid_score": 85.5,
+      "score_difference": -13.5,
+      "improvement_ratio": 0.8636363636363636,
+      "detailed_evaluation": {
+        "final_score": 85.5,
+        "objective_score": 99.0,
+        "deepseek_score": 85.0,
+        "deepseek_reason": "该设计文本展现了较高的专业水平，尤其在空间设计思维和技术细节方面表现突出。专业术语使用准确且深入，如“Cardinal Orientation Mapping”和“Visual Connectivity Matrix”等，体现了对建筑物理环境的深刻理解。场地分析全面，涵盖了光照、风向、地形等多维度因素，显示出对商业场地特性的深入考量。设计方案在创新性和实用性之间取得了良好平衡，例如通过视觉屏障和公共区域景观整合提升用户体验。不足之处在于部分技术细节（如材料选择、结构节点）未充分展开，且创新性解决方案的落地可行性需进一步验证。整体达到优秀标准，接近卓越水平。",
+        "gpt4o_score": 68.0,
+        "gpt4o_reason": "该设计文本在专业术语使用上较为准确，涵盖了如“日照分析”、“微气候评估”、“视觉连接矩阵”、“功能分区”、“流线层级”等建筑学常用术语，显示出一定的专业深度。空间设计思维较为系统，能够体现出对场地、流线、功能关系等方面的基本考虑，符合商业建筑设计的通用流程。然而，技术细节的具体性和可行性不足，缺乏对结构、材料、节能、设备等关键技术环节的深入描述。场地分析虽然涉及多维度，但多为通用性建议，未体现针对具体场地的深入剖析。设计方案整体创新性一般，主要为标准化流程和常规策略，缺乏独特性和创新亮点。整体而言，文本达到良好以下、基本专业水平，适合初步方案梳理，但尚未达到深入和创新的专业要求。",
+        "weights": {
+          "objective": 0.4,
+          "deepseek": 0.3,
+          "gpt4o": 0.3
+        },
+        "calculation_method": "objective:40%, deepseek:30%, gpt4o:30%",
+        "original_scores": {
+          "objective": 99.0,
+          "deepseek": 85.0,
+          "gpt4o": 68.0
+        }
+      },
+      "generation_time": 26.947356462478638
+    },
+    {
+      "site": "commercial_real.jpg",
+      "site_type": "commercial",
+      "method": "gpt4o_baseline",
+      "repetition": 3,
+      "original_score": 100,
+      "new_hybrid_score": 85.9,
+      "score_difference": -14.099999999999994,
+      "improvement_ratio": 0.8590000000000001,
+      "detailed_evaluation": {
+        "final_score": 85.9,
+        "objective_score": 100,
+        "deepseek_score": 85.0,
+        "deepseek_reason": "该设计文本展现了较高的专业水平，尤其在空间设计思维和技术细节方面表现突出。专业术语使用准确且深入，如“Cardinal Orientation Mapping”和“Visual Connectivity Matrix”等，体现了对建筑物理环境的深刻理解。场地分析全面，涵盖了光照、视线、交通等多个维度，且提出了具体的解决方案。设计方案的创新性和实用性结合良好，如可持续排水系统和公共/私密分区的设计。虽然未涉及具体图纸或深化构造节点，但框架性指导已具备优秀商业建筑设计的核心要素。",
+        "gpt4o_score": 68.0,
+        "gpt4o_reason": "该设计文本在专业术语使用上表现较为准确，如“太阳暴露分析”、“视觉连通矩阵”、“功能分区策略”等，显示出一定的建筑学专业基础。但整体术语深度和细致度有限，缺乏更高级的专业表达和具体参数。空间设计思维具备基本的专业性，涵盖了流线、分区、景观等要素，但未见深入的空间组织逻辑或创新性空间策略。技术细节方面，描述较为笼统，未涉及具体的结构、材料、能耗、施工等可行性细节。场地分析有一定广度，涵盖朝向、交通、地形等，但深度不足，缺少对城市肌理、微气候、环境影响等更细致的剖析。设计方案整体偏向通用原则，创新性和实用性表现一般，未见针对商业场地的独特解决方案或新颖构想。综合来看，文本达到基本专业水平，部分内容有一定深度，但整体尚未达到“良好”标准。",
+        "weights": {
+          "objective": 0.4,
+          "deepseek": 0.3,
+          "gpt4o": 0.3
+        },
+        "calculation_method": "objective:40%, deepseek:30%, gpt4o:30%",
+        "original_scores": {
+          "objective": 100,
+          "deepseek": 85.0,
+          "gpt4o": 68.0
+        }
+      },
+      "generation_time": 28.183390378952026
+    },
+    {
+      "site": "industrial_real.jpg",
+      "site_type": "industrial",
+      "method": "gpt4o_baseline",
+      "repetition": 1,
+      "original_score": 100,
+      "new_hybrid_score": 81.1,
+      "score_difference": -18.900000000000006,
+      "improvement_ratio": 0.8109999999999999,
+      "detailed_evaluation": {
+        "final_score": 81.1,
+        "objective_score": 100,
+        "deepseek_score": 75.0,
+        "deepseek_reason": "该设计文本展现了良好的专业水平，尤其在场地分析和空间规划方面有较深入的思考。专业术语使用准确（如“Cardinal Orientation Mapping”“Functional Zoning Strategy”），技术细节（如太阳能利用、微气候分析）具体且可行，场地分析维度全面（涵盖地形、交通、视觉等）。创新性体现在对自然要素的整合（如保留树木）和空间序列设计，但工业场地特有的技术需求（如物流效率、重型设备布局）未充分展开，实用性可进一步结合工业标准深化。整体达到“良好”层级，接近优秀。",
+        "gpt4o_score": 62.0,
+        "gpt4o_reason": "该设计文本在专业术语使用上基本准确，涵盖了如“日照分析”、“微气候”、“功能分区”、“流线组织”等建筑学常用概念，显示出一定的专业基础。但术语深度有限，缺乏更高阶或工业建筑特有的术语（如“生产流程优化”、“工业设备布置”、“厂区物流动线”等）。空间设计思维较为通用，未体现针对industrial场地的特殊空间组织逻辑，如大跨度空间、设备维护通道、危险品隔离等。技术细节层面描述较为泛泛，未涉及结构体系、材料选择、节能措施或工业建筑常见的技术节点。场地分析有一定深度，考虑了朝向、微气候、交通等，但未针对工业用地的特殊需求（如大型车辆出入、噪声控制、污染防护等）做深入分析。设计方案整体偏向常规，缺乏针对工业建筑的创新性和实用性描述。整体来看，文本达到基本专业水平，但缺乏针对性和深度，创新性不足。",
+        "weights": {
+          "objective": 0.4,
+          "deepseek": 0.3,
+          "gpt4o": 0.3
+        },
+        "calculation_method": "objective:40%, deepseek:30%, gpt4o:30%",
+        "original_scores": {
+          "objective": 100,
+          "deepseek": 75.0,
+          "gpt4o": 62.0
+        }
+      },
+      "generation_time": 28.841906547546387
+    },
+    {
+      "site": "industrial_real.jpg",
+      "site_type": "industrial",
+      "method": "gpt4o_baseline",
+      "repetition": 2,
+      "original_score": 100,
+      "new_hybrid_score": 83.2,
+      "score_difference": -16.799999999999997,
+      "improvement_ratio": 0.8320000000000001,
+      "detailed_evaluation": {
+        "final_score": 83.2,
+        "objective_score": 100,
+        "deepseek_score": 82.0,
+        "deepseek_reason": "1. **专业术语使用**（8/10）: 术语准确且覆盖全面（如\"Cardinal Orientation Mapping\"、\"Microclimate Assessment\"），但部分术语（如\"Visual Connectivity Matrix\"）略显生硬，缺乏行业通用性。  \n2. **空间设计思维**（8.5/10）: 系统性较强，功能分区（如\"Public/Private Gradients\"）和流线设计逻辑清晰，但工业场地特有的物流效率、重型设备布局等未充分体现。  \n3. **技术细节**（7.5/10）: 基础技术分析（日照、通风）具体，但缺乏工业建筑关键细节（如荷载要求、结构跨度、设备管线整合）。  \n4. **场地分析**（8/10）: 自然要素（地形、气候）分析深入，但对工业场地特性（污染控制、噪音隔离、货运通道）涉及不足。  \n5. **创新性与实用性**（8/10）: 提出\"视觉屏障\"等实用策略，但工业建筑特有的创新技术（如模块化建造、可持续材料）未提及。  \n\n**总结**: 文本在通用建筑设计层面表现良好，但未充分针对工业类场地深化专业内容，扣分集中在技术细节与工业特性匹配度上。",
+        "gpt4o_score": 62.0,
+        "gpt4o_reason": "该设计文本在专业术语使用上表现较为规范，如“日照分析”、“微气候评估”、“视觉联系矩阵”、“功能分区”等术语准确，显示出一定的建筑学专业基础。然而，术语深度和细致性一般，缺乏更高阶的工业建筑专属词汇（如生产流程、物流流线、设备布置等）。空间设计思维体现为对空间分区、流线和视线的关注，具备基本的专业水准，但未见复杂的空间组织策略或对工业场所特殊需求的深入探讨。技术细节方面，文本多为原则性描述，缺乏具体参数、材料、结构或系统性可行性分析。场地分析维度较全，但深度不足，未针对工业用地的特殊性（如噪声控制、重载交通、污染防控等）做深入分析。设计方案整体较为通用，创新性和实用性一般，未体现针对工业场地的独特解决方案。整体而言，文本达到基本专业水平，但缺乏深度和创新。",
+        "weights": {
+          "objective": 0.4,
+          "deepseek": 0.3,
+          "gpt4o": 0.3
+        },
+        "calculation_method": "objective:40%, deepseek:30%, gpt4o:30%",
+        "original_scores": {
+          "objective": 100,
+          "deepseek": 82.0,
+          "gpt4o": 62.0
+        }
+      },
+      "generation_time": 21.05928659439087
+    },
+    {
+      "site": "industrial_real.jpg",
+      "site_type": "industrial",
+      "method": "gpt4o_baseline",
+      "repetition": 3,
+      "original_score": 95.5,
+      "new_hybrid_score": 82.3,
+      "score_difference": -13.200000000000003,
+      "improvement_ratio": 0.8617801047120418,
+      "detailed_evaluation": {
+        "final_score": 82.3,
+        "objective_score": 95.5,
+        "deepseek_score": 85.0,
+        "deepseek_reason": "该设计文本展现了较高的专业水平，尤其在空间设计思维（如功能分区、流线组织）和技术细节（如日照分析、微气候评估）方面表现出深度。专业术语使用准确（如\"Cardinal Orientation Mapping\"、\"Adjacency Relationships\"），场地分析维度全面（涵盖地形、交通、视觉等）。创新性体现在\"Visual Connectivity Matrix\"等系统性方法论的应用，但工业场地特有的技术可行性（如荷载、工艺流线）可进一步深化。整体达到优秀标准，略逊于顶尖水平。",
+        "gpt4o_score": 62.0,
+        "gpt4o_reason": "该设计文本在专业术语的使用上较为准确，涵盖了如“日照分析”、“微气候评估”、“功能分区”、“流线设计”等基本建筑学术语，但深度有限，多为概念性描述，缺乏针对工业场地的专有术语（如工艺流程、物流动线、设备布置等）。空间设计思维表现为常规的分区和流线组织，未体现工业建筑对大跨度空间、灵活性、生产安全等特殊需求。技术细节方面，描述较为笼统，未涉及结构体系、材料选择、设备布置、能耗控制等可行性细节。场地分析有一定深度，涵盖了日照、风向、地形等，但未针对工业用地的特殊性（如噪声、污染、危险品管理等）做深入探讨。设计方案整体较为常规，缺乏针对工业建筑的创新性和实用性举措。整体达到基本专业水平，但未能体现更高的专业深度和创新性。",
+        "weights": {
+          "objective": 0.4,
+          "deepseek": 0.3,
+          "gpt4o": 0.3
+        },
+        "calculation_method": "objective:40%, deepseek:30%, gpt4o:30%",
+        "original_scores": {
+          "objective": 95.5,
+          "deepseek": 85.0,
+          "gpt4o": 62.0
+        }
+      },
+      "generation_time": 23.736729621887207
+    },
+    {
+      "site": "residential_real.jpg",
+      "site_type": "residential",
+      "method": "gpt4o_baseline",
+      "repetition": 1,
+      "original_score": 100,
+      "new_hybrid_score": 85.9,
+      "score_difference": -14.099999999999994,
+      "improvement_ratio": 0.8590000000000001,
+      "detailed_evaluation": {
+        "final_score": 85.9,
+        "objective_score": 100,
+        "deepseek_score": 85.0,
+        "deepseek_reason": "该设计文本展现了高度的专业性和深度，尤其在空间设计思维、技术细节和场地分析方面表现突出。专业术语使用准确且具有深度（如\"Cardinal Orientation Mapping\"、\"Visual Connectivity Matrix\"等），空间组织逻辑清晰，技术方案具体可行（如太阳能优化、微气候调节等）。场地分析全面且深入，涵盖了地形、气候、视觉和交通等多维度。设计方案在创新性和实用性之间取得了良好平衡（如景观整合、视线管理）。主要提升空间在于可补充具体材料/构造细节和量化分析数据，以接近卓越水平。",
+        "gpt4o_score": 68.0,
+        "gpt4o_reason": "该设计文本在专业术语的使用上较为准确，涵盖了“日照分析”“微气候评估”“视觉通廊”“邻里关系”“可达性网络”“地形分析”等建筑学常用术语，体现出一定的专业深度。空间设计思维方面，能够关注场地与环境、邻里、交通等多维度关系，显示出较好的空间组织意识。技术细节方面，虽然提及了遮阳、通风、排水等要点，但缺乏具体的技术参数和可行性说明，实际操作性不强。场地分析内容全面，但深度有限，多为原则性描述，缺乏数据支撑和针对性策略。设计方案的创新性和实用性表现一般，基本遵循常规做法，未见突出创新点。整体来看，文本具备基本的专业水平和一定深度，但在细节、创新和技术可行性方面仍有提升空间。",
+        "weights": {
+          "objective": 0.4,
+          "deepseek": 0.3,
+          "gpt4o": 0.3
+        },
+        "calculation_method": "objective:40%, deepseek:30%, gpt4o:30%",
+        "original_scores": {
+          "objective": 100,
+          "deepseek": 85.0,
+          "gpt4o": 68.0
+        }
+      },
+      "generation_time": 28.937498807907104
+    },
+    {
+      "site": "residential_real.jpg",
+      "site_type": "residential",
+      "method": "gpt4o_baseline",
+      "repetition": 2,
+      "original_score": 100,
+      "new_hybrid_score": 85.0,
+      "score_difference": -15.0,
+      "improvement_ratio": 0.85,
+      "detailed_evaluation": {
+        "final_score": 85.0,
+        "objective_score": 100,
+        "deepseek_score": 82.0,
+        "deepseek_reason": "该设计文本展现了较高的专业水平，尤其在空间设计思维（如功能分区和流线层次）和场地分析（如方位、微气候、地形）方面表现出深度。专业术语使用准确，技术细节（如遮阳、排水）具体且可行。创新性体现在视觉连接矩阵和可持续策略的整合上，但缺乏突破性设计理念或具体技术参数（如材料规格、结构节点），实用性论证可进一步强化。整体达到良好以上，接近优秀水平。",
+        "gpt4o_score": 68.0,
+        "gpt4o_reason": "该设计文本在专业术语的使用上较为准确，涵盖了如“日照分析”、“微气候评估”、“功能分区”、“流线设计”等建筑学常用术语，体现出一定的专业深度。空间设计思维方面，能够体现出对空间分区、视线引导、私密性与公共性的把控，具备基本的专业水准。技术细节方面，虽然提及了遮阳、通风、排水、挡土墙等要素，但描述较为泛泛，缺乏具体参数或实际做法，技术可行性分析不够深入。场地分析层面，涵盖了朝向、地形、交通、景观等多维度，但分析深度有限，未见对特殊场地条件的针对性策略。设计创新性和实用性方面，方案以常规做法为主，缺乏新颖的空间组织或技术应用，创新性一般，但实用性较强。总体而言，文本展现了良好的建筑学基础和专业视角，但在细节深度、创新表达和针对性分析方面尚有提升空间。",
+        "weights": {
+          "objective": 0.4,
+          "deepseek": 0.3,
+          "gpt4o": 0.3
+        },
+        "calculation_method": "objective:40%, deepseek:30%, gpt4o:30%",
+        "original_scores": {
+          "objective": 100,
+          "deepseek": 82.0,
+          "gpt4o": 68.0
+        }
+      },
+      "generation_time": 33.97557091712952
+    },
+    {
+      "site": "residential_real.jpg",
+      "site_type": "residential",
+      "method": "gpt4o_baseline",
+      "repetition": 3,
+      "original_score": 92.0,
+      "new_hybrid_score": 80.9,
+      "score_difference": -11.099999999999994,
+      "improvement_ratio": 0.8793478260869566,
+      "detailed_evaluation": {
+        "final_score": 80.9,
+        "objective_score": 92.0,
+        "deepseek_score": 85.0,
+        "deepseek_reason": "该设计文本展现了较高的专业水平，尤其在空间设计思维和技术细节方面表现突出。专业术语使用准确且深入（如\"Cardinal Orientation Mapping\"、\"Microclimate Assessment\"等），体现了对建筑物理环境的系统考量。场地分析维度全面（涵盖日照、视线、交通、地形等），技术方案具体可行（如排水设计、功能分区策略）。创新性体现在将环境分析与空间序列规划结合，实用性通过清晰的交通组织和功能分区得以保证。不足之处在于未提供具体的设计图示或量化数据支撑分析结论，若能补充案例应用或技术创新细节可达更高分数。",
+        "gpt4o_score": 62.0,
+        "gpt4o_reason": "该设计文本展现了建筑设计流程的基本专业性，使用了部分专业术语（如“卡迪纳尔朝向”、“遮阳装置”、“微气候评估”、“视觉连通矩阵”、“功能分区”等），但整体术语深度和准确性一般，部分表达偏向通用指导而非专业细致。空间设计思维具备基本的专业逻辑，如对日照、景观、交通流线、功能分区等的关注，但缺乏针对住宅场地的深入剖析和具体案例。技术细节层面，描述较为笼统，缺乏可操作性强的具体措施（如结构体系、节能技术、材料选择等）。场地分析涉及面较广，但深度不足，未体现对住宅场地特殊性的深入理解。创新性和实用性方面，内容以常规流程为主，缺乏新颖设计思路或独特见解。整体达到基本专业水平，但距离“良好”尚有差距。",
+        "weights": {
+          "objective": 0.4,
+          "deepseek": 0.3,
+          "gpt4o": 0.3
+        },
+        "calculation_method": "objective:40%, deepseek:30%, gpt4o:30%",
+        "original_scores": {
+          "objective": 92.0,
+          "deepseek": 85.0,
+          "gpt4o": 62.0
+        }
+      },
+      "generation_time": 15.432731866836548
+    },
+    {
+      "site": "villa_real.jpg",
+      "site_type": "villa",
+      "method": "gpt4o_baseline",
+      "repetition": 1,
+      "original_score": 100,
+      "new_hybrid_score": 87.1,
+      "score_difference": -12.900000000000006,
+      "improvement_ratio": 0.871,
+      "detailed_evaluation": {
+        "final_score": 87.1,
+        "objective_score": 100,
+        "deepseek_score": 85.0,
+        "deepseek_reason": "该设计文本展现出高度的专业性和深度，尤其在场地分析和空间规划方面表现突出。专业术语使用准确且深入（如“Cardinal Orientation Mapping”、“Visual Connectivity Matrix”），空间设计思维系统化（如功能分区和活动映射）。技术细节具体且可行（如太阳能利用、排水设计），场地分析全面（涵盖微气候、地形、视觉连接等）。设计方案兼具创新性（如屋顶花园）和实用性（如交通整合）。主要提升空间在于可补充更多创新技术或材料的应用细节，以及更深入的结构/系统整合说明。整体达到优秀水平。",
+        "gpt4o_score": 72.0,
+        "gpt4o_reason": "该设计文本在专业术语的使用上较为准确，涵盖了如“日照分析”、“微气候评估”、“视觉连接矩阵”、“功能分区”等建筑学常用术语，显示出一定的专业深度。空间设计思维体现为对朝向、视线、邻里关系和动线的系统性考虑，符合别墅设计的基本要求。技术细节方面，虽然提及了如“遮阳装置”、“风道利用”、“场地排水”等要点，但多为原则性描述，缺乏具体的技术参数或实现方法，实际可行性论证不够充分。场地分析维度较为全面，涵盖了气候、地形、交通、景观等，但分析深度仍有提升空间，例如对微气候或地形的具体响应措施未详细展开。创新性方面，文本提出了屋顶花园、视觉通廊等常见设计策略，实用性较强，但缺乏突破性的新颖构想。整体来看，文本达到良好水平，但在技术细节和创新性方面还有提升空间。",
+        "weights": {
+          "objective": 0.4,
+          "deepseek": 0.3,
+          "gpt4o": 0.3
+        },
+        "calculation_method": "objective:40%, deepseek:30%, gpt4o:30%",
+        "original_scores": {
+          "objective": 100,
+          "deepseek": 85.0,
+          "gpt4o": 72.0
+        }
+      },
+      "generation_time": 31.04683756828308
+    },
+    {
+      "site": "villa_real.jpg",
+      "site_type": "villa",
+      "method": "gpt4o_baseline",
+      "repetition": 2,
+      "original_score": 100,
+      "new_hybrid_score": 85.0,
+      "score_difference": -15.0,
+      "improvement_ratio": 0.85,
+      "detailed_evaluation": {
+        "final_score": 85.0,
+        "objective_score": 100,
+        "deepseek_score": 82.0,
+        "deepseek_reason": "1. **专业术语使用**（8/10）: 术语准确且有一定深度（如\"passive solar heating\"、\"grading strategies\"），但部分概念可更具体（如具体材料或构造术语）。  \n2. **空间设计思维**（8.5/10）: 功能分区清晰（公共/私密梯度、活动映射），但缺乏对空间尺度或人体工学的细化讨论。  \n3. **技术细节**（7.5/10）: 提及排水、采光等可行性策略，但未涉及结构系统或节能技术参数。  \n4. **场地分析**（9/10）: 全面覆盖方位、视线、地形等，阴影研究和拓扑分析尤为突出，但微气候数据（如风速）可补充。  \n5. **创新性与实用性**（8/10）: 方案结合被动式设计，屋顶平台等元素实用，但创新性未突破常规别墅设计范式。  \n\n整体达到良好以上水平，若深化技术细节或提出更具突破性的设计策略（如模块化构造、零碳技术），可进一步提升分数。",
+        "gpt4o_score": 68.0,
+        "gpt4o_reason": "该设计文本在专业术语的使用上表现尚可，能够准确描述如“功能分区”、“视觉联系”、“场地高程分析”等建筑学常用概念，显示出一定的专业基础。空间设计思维方面，文本体现了对空间布局、动线组织和功能分区的基本理解，符合别墅设计常规逻辑。但在技术细节上，描述较为泛泛，缺乏具体的构造、材料、节能或结构实现层面的细节，难以支撑方案的可行性。场地分析虽然涵盖了朝向、景观、邻里关系等要素，但深度不足，缺少对微气候、地形复杂性、土壤条件等更细致的考量。创新性和实用性方面，方案以常规做法为主，未见明显创新点，但整体实用性较好。整体来看，文本达到基本专业水平，部分内容有一定深度，但尚未达到“良好”标准。",
+        "weights": {
+          "objective": 0.4,
+          "deepseek": 0.3,
+          "gpt4o": 0.3
+        },
+        "calculation_method": "objective:40%, deepseek:30%, gpt4o:30%",
+        "original_scores": {
+          "objective": 100,
+          "deepseek": 82.0,
+          "gpt4o": 68.0
+        }
+      },
+      "generation_time": 16.595850706100464
+    },
+    {
+      "site": "villa_real.jpg",
+      "site_type": "villa",
+      "method": "gpt4o_baseline",
+      "repetition": 3,
+      "original_score": 100,
+      "new_hybrid_score": 81.1,
+      "score_difference": -18.900000000000006,
+      "improvement_ratio": 0.8109999999999999,
+      "detailed_evaluation": {
+        "final_score": 81.1,
+        "objective_score": 100,
+        "deepseek_score": 75.0,
+        "deepseek_reason": "该设计文本在专业术语使用（如\"Cardinal Orientation Mapping\"、\"Functional Zoning Strategy\"）和技术细节（如阴影分析、分级策略）方面表现出良好的专业性，符合villa设计的核心要求。空间设计思维通过明确的区域划分和动线层级得到体现，场地分析涵盖了方位、视线、地形等关键维度。但存在未完成的\"Flexibility Planning\"部分，且创新性解决方案和量化技术参数（如具体遮阳系数、材料规格）的缺失限制了更高评分。整体达到良好专业水平，但需补充完整性和深化技术论证以实现突破。",
+        "gpt4o_score": 62.0,
+        "gpt4o_reason": "该设计文本在专业术语使用上较为准确，涵盖了如“卡迪纳尔朝向分析”、“视觉连通性”、“功能分区”、“流线层级”等常见建筑学术语，但整体表述偏向通用，缺乏针对villa场地的深入探讨。空间设计思维体现了基本的专业水平，能够识别空间分区、流线组织和尺度关系，但未见对别墅空间特有的生活方式、私密性与开放性的平衡等更高阶思考。技术细节层面，提及了遮阳、排水、道路接口等要素，但多为原则性建议，缺乏具体做法和可行性分析。场地分析部分涵盖了朝向、视线、地形等基本内容，但深度不够，如对微气候、景观资源、场地限制等未有细致剖析。创新性和实用性方面，文本以常规做法为主，缺乏新颖的空间组织或技术应用。总体而言，文本体现了基本的建筑学专业素养，但在深度、细节和创新性方面有待提升。",
+        "weights": {
+          "objective": 0.4,
+          "deepseek": 0.3,
+          "gpt4o": 0.3
+        },
+        "calculation_method": "objective:40%, deepseek:30%, gpt4o:30%",
+        "original_scores": {
+          "objective": 100,
+          "deepseek": 75.0,
+          "gpt4o": 62.0
+        }
+      },
+      "generation_time": 24.861919403076172
+    }
+  ]
+}

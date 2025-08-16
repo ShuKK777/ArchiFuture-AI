@@ -1,0 +1,67 @@
+# 大型模型文件 - 不应该提交到Git
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.h5
+
+# 特别大的模型目录
+ArchiFuture/tools/visual_thinking/models/
+ArchiFuture/tools/visual_thinking/code/transformers/
+ArchiFuture/tools/editing/anydoor/path/
+ArchiFuture/tools/detection/grounding_dino/weights/
+ArchiFuture/tools/editing/anydoor/checkpoints/
+ArchiFuture/tools/editing/instruct_pix2pix/checkpoints/
+ArchiFuture/tools/optimization/inpaint_anything/pretrained_models/
+ArchiFuture/tools/generation/boxdiff/diffusers-generation-text-box/
+ArchiFuture/tools/generation/diffusers/
+ArchiFuture/tools/segmentation/sam/
+ArchiFuture/tools/retrieval/model/
+ArchiFuture/tools/retrieval/data/
+ArchiFuture/evaluation/models/
+ArchiFuture/evaluation/results/
+
+# 编译和构建文件
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# 环境变量
+.env
+.venv
+env/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 日志文件
+*.log
+debug_output.log
+
+# 临时文件
+tmp/
+temp/
+*.tmp
+
+# 输出目录
+outputs/
+inputs/*.png
+inputs/*.jpg
+inputs/*.jpeg
